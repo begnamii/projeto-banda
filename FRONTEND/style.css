@@ -148,3 +148,9 @@ body {
   width: 100%;
   height: 150px;
 }
+
+.data_hora {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
